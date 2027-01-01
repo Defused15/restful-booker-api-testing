@@ -10,7 +10,7 @@
     "postman:sync": "rm -rf postman/collections/Restful-Booker && postman collection migrate Restful-Booker.postman_collection.json -o postman/collections/Restful-Booker"
   },
   "devDependencies": {
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.66.1",
     "newman": "^6.2.3"
   }
 }
